@@ -25,6 +25,7 @@ Altonss
 Michael Moroni
 Eric
 damjang
+PRATHAMESH BHAGAT 
 GM
 Petr Novák
 laralem
@@ -38,6 +39,7 @@ Aayush Gupta
 NooB9496
 Scrambled777
 josé m
+delvani
 Kachelkaiser
 ikanakova
 Nyatsuki
@@ -51,7 +53,6 @@ Traductor
 Balázs Meskó
 Samantaz Fox
 mdvhimself
-delvani
 Stephan Paternotte
 Feike
 Arno-github
@@ -84,24 +85,23 @@ e-michalak
 தமிழ் நேரம்
 mrestivill
 hajertabbane
-Denis Shilin
-Renko
-Ricky Tigg
-Robin Liu
-Ziad OUALHADJ
-inavleb
 ezn24
+Ziad OUALHADJ
+Robin Liu
+Ricky Tigg
+Renko
+Denis Shilin
 しいたけ
 Alexander Ivanov
-Miha Frangež
-stavpup
-ehrt74
-dukezas
-Virginie
-Tim Trek
-Thu-Trang Pham
-Sylvain Pichon
 Peter Dave Hello
+Sylvain Pichon
+Thu-Trang Pham
+Tim Trek
+Virginie
+dukezas
+ehrt74
+stavpup
+Miha Frangež
 Alì Mortacci
 Andre Costa
 Arif Budiman
@@ -115,5 +115,4 @@ Libre
 echo r"0xX4H" | rev
 rudy3
 Michael Gangolf
-PRATHAMESH BHAGAT 
 Thomas Bertels
